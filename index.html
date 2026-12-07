@@ -436,6 +436,7 @@
 
   function renderResult(){
     state.done = true;
+    try{ localStorage.removeItem(KEY); }catch(e){}
     top.hidden = false;
     progressWrap.hidden = false;
     stepLabel.textContent = "已完成";
